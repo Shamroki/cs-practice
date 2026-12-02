@@ -45,6 +45,7 @@ ax3.grid(True,alpha = 0.3,axis='y')
 plt.savefig(charts/'03_travel_time.png',dpi = 120)
 plt.show()
 
+
 study_hours = [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 6]
 test_score = [42, 47, 51, 56, 58, 64, 67, 71, 74, 81]
 
