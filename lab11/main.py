@@ -21,6 +21,7 @@ plt.show()
 courses = ["Python", "Английский", "Дизайн", "Робототехника"]
 students = [34, 21, 17, 28]
 
+
 fig2 , ax2 = plt.subplots(figsize = (7,4))
 ax2.set_title("Запись на факультативы")
 ax2.set_xlabel('Факультатив')
