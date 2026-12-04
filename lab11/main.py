@@ -55,6 +55,7 @@ ax4.set_title("Подготовка и результат теста")
 ax4.set_xlabel('Подготовка, часы')
 ax4.set_ylabel('Баллы')
 
+
 plt.savefig(charts/'04_study_score.png',dpi = 120)
 plt.show()
 
